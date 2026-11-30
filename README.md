@@ -18,6 +18,12 @@ Identify active and inactive department assignments.
 Analyse department manager experience.
 Identify managers with the highest experience.
 
+Dashboard Preview
+
+1. Workforce Dashboard
+2. Salary Analysis Dashboard
+3. Department Performance Dashboard
+
 Tools & Technologies
 
 Power BI Desktop – Dashboard development and data visualisation.
